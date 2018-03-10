@@ -80,7 +80,7 @@ Bias and CrossHint:
 
 2) Tensorflow 
 
-3 )Python 3.6
+3) Python 3.6
 
 ### Contribution : 
 
