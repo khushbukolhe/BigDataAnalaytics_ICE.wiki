@@ -62,7 +62,9 @@ The accuracy is 90%
 
 ### Visualization using Tensorboard: 
 
-Command from the terminal: 
+Command from the terminal: At the logs folder of the project execute the following command 
+
+Tensorboard --logdir = train
 
 ![img1](https://github.com/khushbukolhe/BigDataAnalaytics_ICE/blob/master/ICE_8/DOCUMENT/Code.png)
 
@@ -88,6 +90,10 @@ Bias and CrossHint:
 2) Tensorflow 
 
 3) Python 3.6
+
+### Source Code
+
+https://github.com/khushbukolhe/BigDataAnalaytics_ICE/tree/master/ICE_8/SOURCE
 
 ### Contribution : 
 
