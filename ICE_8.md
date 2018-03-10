@@ -50,29 +50,36 @@ MNIST is a simple computer vision dataset. It consists of images of handwritten 
 
 ### Screenshots:
 
- Traininng the model:
+ Traininng the model: 
 
-![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/tree/master/ICE_6](image1)
+![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/blob/master/ICE_8/DOCUMENT/Train.png](image1)
 
- Testing the model:
+ Testing the model: Successfully ran the test
 
-![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/tree/master/ICE_6](image1)
+![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/blob/master/ICE_8/DOCUMENT/Test.png](image1)
 
-The accuracy is 94%
+The accuracy is 90%
 
 ### Visualization using Tensorboard: 
 
-Command from the terminal:
-![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/tree/master/ICE_6](image1)
+Command from the terminal: 
+
+![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/blob/master/ICE_8/DOCUMENT/Code.png](image1)
 
 Graph:
-![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/tree/master/ICE_6](image1)
+
+![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/blob/master/ICE_8/DOCUMENT/graph.png](image1)
 
 Cross Entropy:
-![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/tree/master/ICE_6](image1)
+
+![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/blob/master/ICE_8/DOCUMENT/tensorboard.png](image1)
 
 Bias and CrossHint:
-![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/tree/master/ICE_6](image1)
+
+![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/blob/master/ICE_8/DOCUMENT/biasANDcROSSHINT.png](image1)
+
+![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/blob/master/ICE_8/DOCUMENT/biasANDcROSSHINT1.png](image1)
+
 
 ### Configuration
 
