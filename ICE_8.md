@@ -2,7 +2,6 @@
 
 ## IN-CLASS EXERCISE #8
 
-
 TensorFlow Programming: 
 
 Write a TensorFlow program for the following Task. Implement SoftMax Classification for MNIST Dataset and report its accuracy. Show the tensor board for the task.Include the following in your wiki page 
@@ -10,7 +9,7 @@ Write a TensorFlow program for the following Task. Implement SoftMax Classificat
 Compare the Logistic and Softmax Regression.
 Explain placeholders and feed_dict.
 
-Submitted by :
+### Submitted by :
 
 Khushbu Kolhe (9)
 Shreeya Shridhar (21)
@@ -31,18 +30,24 @@ Placeholder simply allocates block of memory for future use. Later, we can use f
 
 Logistic regression Is a binary classifier and softmax regression is one way(there are other ways) to implement an multi-class classifier. The number of output layers in softmax regression is equal to the number of class one want to predict. Softmax Regression (synonyms: Multinomial Logistic, Maximum Entropy Classifier, or just Multi-class Logistic Regression) is a generalization of logistic regression
 
-## MNIST - MNIST is a simple computer vision dataset. It consists of images of handwritten digits.It also includes labels for each image, telling us which digit it is. 
+## MNIST 
+ 
+MNIST is a simple computer vision dataset. It consists of images of handwritten digits.It also includes labels for each image, telling us which digit it is. 
 
-The following steps are followed:
 
-1). Created a softmax regression function that is a model for recognizing MNIST digits, it is based on every pixel 
+### The following steps are followed:
+
+1) Created a softmax regression function that is a model for recognizing MNIST digits, it is based on every pixel 
     in the image.
-2). Using Tensorflow to train the model which uses large exmaples to recognize the data
-    Check the model's accuracy with our test data.
-3). Model accuracy is generated in the test.
-4). Used Tensorboard for visualization - Installed tensorflow-tensorboard package.
 
-Screenshots:
+2)  Using Tensorflow to train the model which uses large exmaples to recognize the data
+    Check the model's accuracy with our test data.
+
+3)  Model accuracy is generated in the test.
+
+4)  Used Tensorboard for visualization - Installed tensorflow-tensorboard package.
+
+### Screenshots:
 
 ### Traininng the model:
 
@@ -69,6 +74,7 @@ Bias and CrossHint:
 ![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/tree/master/ICE_6](image1)
 
 ### Configuration
+
 1) PyCharm
 
 2) Tensorflow 
@@ -76,14 +82,18 @@ Bias and CrossHint:
 3 )Python 3.6
 
 ### Contribution : 
+
 We contributed equally for this assignment.
 
 Khushbu Shashikant Kolhe(9) - 50%
 
 Shreyaa Sridhar(21) - 50%
 
-References
+### References
 
+https://www.tensorflow.org/versions/r1.1/get_started/mnist/beginners
+
+https://www.tensorflow.org/
 
 
 
