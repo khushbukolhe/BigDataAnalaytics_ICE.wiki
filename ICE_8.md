@@ -12,13 +12,14 @@ Explain placeholders and feed_dict.
 ### Submitted by :
 
 Khushbu Kolhe (9)
+
 Shreeya Shridhar (21)
 
 ## Tensorflow Basics
 
 TensorFlow is a library for number crunching created and maintained by Google. It’s used mainly for machine learning (especially deep learning) tasks.TensorFlow provides many APIs.On the more technical side, TensorFlow allows you to do computations on your PC/Mac (CPU & GPU), Android, iOS and lots more places. Of course, being created by Google, it aims to bring massive parallelism to your backprop musings. The main abstraction behind all the magic is stateful dataflow graphs.
 
-## Some basic concepts in tensorflow:
+## Some concepts in tensorflow:
 
 Placeholder: A placeholder is simply a variable that we will assign data to at a later date. It allows us to create our operations and build our computation graph, without needing the data. In TensorFlow terminology, we then feed data into the graph through these placeholders.
 
@@ -49,11 +50,11 @@ MNIST is a simple computer vision dataset. It consists of images of handwritten 
 
 ### Screenshots:
 
-### Traininng the model:
+ Traininng the model:
 
 ![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/tree/master/ICE_6](image1)
 
-### Testing the model:
+ Testing the model:
 
 ![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/tree/master/ICE_6](image1)
 
