@@ -52,7 +52,9 @@ MNIST is a simple computer vision dataset. It consists of images of handwritten 
 
  Traininng the model: 
 
-(image1)![https://github.com/khushbukolhe/BigDataAnalaytics_ICE/blob/master/ICE_8/DOCUMENT/Train.png]
+![img1](https://github.com/khushbukolhe/BigDataAnalaytics_ICE/blob/master/ICE_8/DOCUMENT/Train.png)
+
+(image1)![![img1](https://github.com/khushbukolhe/BigDataAnalaytics_ICE/blob/master/ICE_8/DOCUMENT/Train.png)]
 
  Testing the model: Successfully ran the test
 
